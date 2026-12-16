@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nook</string>
+
+    <!-- Model setup -->
+    <string name="setup_title">Set up your offline model</string>
+    <string name="setup_body">Nook runs %1$s on this phone. It downloads once (about %2$s). After that, every chat stays on the device and works without internet.</string>
+    <string name="setup_step_license">Accept the Gemma license on Hugging Face</string>
+    <string name="setup_step_license_action">Open license page</string>
+    <string name="setup_step_token">Paste a Hugging Face read token</string>
+    <string name="setup_token_label">Hugging Face token</string>
+    <string name="setup_token_show">Show token</string>
+    <string name="setup_token_hide">Hide token</string>
+    <string name="setup_step_download">Download the model</string>
+    <string name="setup_download_button">Download model</string>
+    <string name="setup_free_space">%1$s free on this phone</string>
+    <string name="setup_not_enough_space">Free up space first. The model needs about %1$s.</string>
+    <string name="setup_wifi_hint">Use Wi‑Fi. The download keeps going if you leave the app.</string>
+    <string name="setup_waiting">Waiting for a network connection</string>
+    <string name="setup_progress">%1$s of %2$s</string>
+    <string name="setup_cancel">Cancel download</string>
+    <string name="setup_retry">Try again</string>
+    <string name="setup_failed_title">Download stopped</string>
+
+    <!-- Download worker -->
+    <string name="notification_channel_downloads">Model downloads</string>
+    <string name="notification_download_title">Downloading the offline model</string>
+    <string name="download_error_access">Hugging Face refused the download. Accept the Gemma license with the same account, then paste a read token.</string>
+    <string name="download_error_http">The server answered with HTTP %1$d.</string>
+    <string name="download_error_io">The connection dropped. Check your network and try again.</string>
+    <string name="download_error_storage">Couldn\'t save the model file. Check free space and try again.</string>
+    <string name="download_error_missing">The download finished but the model file is missing.</string>
+
+    <!-- Chat -->
+    <string name="chat_new">New chat</string>
+    <string name="chat_open_history">Open chat history</string>
+    <string name="status_idle">Starting</string>
+    <string name="status_loading">Loading model</string>
+    <string name="status_ready">Offline, running on %1$s</string>
+    <string name="status_failed">Model didn\'t load</string>
+    <string name="chat_retry_load">Retry</string>
+    <string name="chat_empty_title">Ask anything</string>
+    <string name="chat_empty_body">Answers are generated on this phone. Nothing you type or photograph leaves it.</string>
+    <string name="suggestion_1">Explain how vaccines train the immune system</string>
+    <string name="suggestion_2">Compare tea and coffee for an afternoon break</string>
+    <string name="suggestion_3">Give me a 20-minute bodyweight workout</string>
+
+    <string name="input_placeholder">Message</string>
+    <string name="input_attach">Attach a photo</string>
+    <string name="input_camera">Take a photo</string>
+    <string name="input_send">Send</string>
+    <string name="input_stop">Stop</string>
+    <string name="input_remove_image">Remove photo</string>
+    <string name="input_image_preparing">Preparing photo</string>
+
+    <string name="message_from_cache">Answered from cache</string>
+    <string name="message_timing">First token %1$s, done in %2$s</string>
+    <string name="message_stopped">Stopped</string>
+    <string name="message_copy">Copy</string>
+    <string name="message_building_layout">Building layout</string>
+    <string name="message_user_image">Attached photo</string>
+    <string name="seconds_format">%1$.1f s</string>
+
+    <!-- Drawer -->
+    <string name="drawer_title">Chats</string>
+    <string name="drawer_empty">Your chats will appear here.</string>
+    <string name="drawer_group_today">Today</string>
+    <string name="drawer_group_yesterday">Yesterday</string>
+    <string name="drawer_group_week">Previous 7 days</string>
+    <string name="drawer_group_older">Older</string>
+    <string name="drawer_delete">Delete chat</string>
+    <string name="drawer_delete_title">Delete this chat?</string>
+    <string name="drawer_delete_body">“%1$s” and its photos will be removed from this phone.</string>
+    <string name="drawer_delete_confirm">Delete</string>
+    <string name="drawer_delete_cancel">Cancel</string>
+
+    <string name="error_dismiss">Dismiss</string>
+    <string name="error_image">Couldn\'t open that photo.</string>
+    <string name="error_generation">The model couldn\'t answer.</string>
+</resources>
